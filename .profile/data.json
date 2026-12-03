@@ -1,5 +1,5 @@
 {
- "key": "fcbc5648",
+ "key": "7c40fb25",
  "stars": 0,
  "contributions": 9,
  "repos": 3,
@@ -99,15 +99,19 @@
    {
     "c": 0,
     "day": 2,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 3,
     "today": true
    },
-   null,
    null,
    null
   ]
  ],
  "streak": {
-  "current": 2,
+  "current": 0,
   "longest": 2
  },
  "pins": [],
