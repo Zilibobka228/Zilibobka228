@@ -1,5 +1,5 @@
 {
- "key": "121250ae",
+ "key": "9710808d",
  "stars": 0,
  "contributions": 13,
  "repos": 5,
@@ -89,9 +89,13 @@
    {
     "c": 0,
     "day": 21,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 22,
     "today": true
    },
-   null,
    null,
    null,
    null,
